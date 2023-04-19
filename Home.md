@@ -15,8 +15,8 @@
 
 ## Trenutno se radi
 
--Prenošenje designa u react kod
--searchbar backend fukncionalnost
+- Prenošenje designa u react kod
+- searchbar backend fukncionalnost
 
 ## Zahtjevi projekta
 
