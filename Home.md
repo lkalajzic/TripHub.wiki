@@ -1,4 +1,4 @@
-# tripHub
+# TripHub
 
 ## Zaduženja
 
