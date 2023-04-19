@@ -13,6 +13,11 @@
 - Milestones su postavljeni na temelju WBS i PERT dijagrama koje smo osmislili
 - Međusobnom komunikacijom određujemo zadatke u projektu
 
+## Trenutno se radi
+
+-Prenošenje designa u react kod
+-searchbar backend fukncionalnost
+
 ## Zahtjevi projekta
 
 - Ideja projekta je napraviti stranicu pomoću koje korisnik može unijeti datum, budžet i odredište
