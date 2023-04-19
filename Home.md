@@ -1,5 +1,19 @@
 # TripHub
 
+## Trenutno se radi
+
+- Prenošenje designa u react kod
+- searchbar backend fukncionalnost
+
+## Složeniji dijelovi koda
+
+- Trenutno nema složenijih dijelova koda
+- Developani su samo componenti s dizajna koji su spremni da budu stavljeni na stranice
+
+## Riješeni problemi
+
+- Trenutno nije bilo velikih problema i prepreka u kodu.
+
 ## Zaduženja
 
 - Luka Kalejžić: settanje up, front-end
@@ -13,22 +27,9 @@
 - Milestones su postavljeni na temelju WBS i PERT dijagrama koje smo osmislili
 - Međusobnom komunikacijom određujemo zadatke u projektu
 
-## Trenutno se radi
-
-- Prenošenje designa u react kod
-- searchbar backend fukncionalnost
-
 ## Zahtjevi projekta
 
 - Ideja projekta je napraviti stranicu pomoću koje korisnik može unijeti datum, budžet i odredište
 - Na temelju tih podataka izbacujemo opcije za putovanja
 - Projekt se odrađuje pomoću MERN stacka
 
-## Složeniji dijelovi koda
-
-- Trenutno nema složenijih dijelova koda
-- Developani su samo componenti s dizajna koji su spremni da budu stavljeni na stranice
-
-## Riješeni problemi
-
-- Trenutno nije bilo velikih problema i prepreka u kodu.
