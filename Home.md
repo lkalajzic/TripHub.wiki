@@ -1,35 +1,34 @@
 # TripHub
 
-## Trenutno se radi
+## Current Work in Progress
 
-- Prenošenje designa u react kod
-- searchbar backend fukncionalnost
+- Translating design into React code
+- Implementing backend functionality for the search bar
 
-## Složeniji dijelovi koda
+## Complex Code Components
 
-- Trenutno nema složenijih dijelova koda
-- Developani su samo componenti s dizajna koji su spremni da budu stavljeni na stranice
+- There are currently no complex code components.
+- Only design components that are ready to be placed on the pages have been developed.
 
-## Riješeni problemi
+## Solved Issues
 
-- Trenutno nije bilo velikih problema i prepreka u kodu.
+- There haven't been any major issues or obstacles in the code so far.
 
-## Zaduženja
+## Responsibilities
 
-- Luka Kalejžić: settanje up, front-end
-- Luka Antunović i Krešimir Troha: backend, rad na search baru i istraživanje backend tehnologija radi kasnije integracije u projekt
-- David Grubešić i Rok Lulić: front-end development, integracija dizajna u React kod za daljnju uporabu
+- Luka Kalejžić: Setup, front-end development
+- Luka Antunović and Krešimir Troha: Backend development, working on the search bar and researching backend technologies for future integration into the project
+- David Grubešić and Rok Lulić: Front-end development, integrating design into React code for further use
 
-## Procesi i operativne procedure
+## Processes and Operational Procedures
 
-- Podijeljeni smo u dvije grupe, jednu za frontend, a drugu za backend
-- Koristimo milestones kako bismo se organizirali na vrijeme
-- Milestones su postavljeni na temelju WBS i PERT dijagrama koje smo osmislili
-- Međusobnom komunikacijom određujemo zadatke u projektu
+- We are divided into two groups, one for frontend and one for backend.
+- We use milestones to organize ourselves in a timely manner.
+- Milestones are set based on the Work Breakdown Structure (WBS) and PERT diagrams we have designed.
+- We determine tasks in the project through mutual communication.
 
-## Zahtjevi projekta
+## Project Requirements
 
-- Ideja projekta je napraviti stranicu pomoću koje korisnik može unijeti datum, budžet i odredište
-- Na temelju tih podataka izbacujemo opcije za putovanja
-- Projekt se odrađuje pomoću MERN stacka
-
+- The project idea is to create a website where users can enter a date, budget, and destination.
+- Based on this information, we provide travel options.
+- The project is being developed using the MERN stack.
