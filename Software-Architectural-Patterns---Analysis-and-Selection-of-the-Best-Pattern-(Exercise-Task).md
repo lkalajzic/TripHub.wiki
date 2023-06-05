@@ -15,4 +15,4 @@ Some of the relevant architectural patterns that we can consider are Model-View-
 
 - **Event-Driven Architecture** is a pattern that addresses the challenges of asynchronous events and reactive systems. This pattern provides increased scalability and fault tolerance. However, it requires well-defined event-based communication and increases the complexity of event tracking and system maintenance.
 
-Considering the current project complexity and functional requirements, the best options seem to be the **Model-View-Controller (MVC)** or **Layered Architecture** pattern. These patterns provide good code organization and facilitate maintenance and scalability.
+Considering the current project complexity and functional requirements, the best options seem to be the **Model-View-Controller (MVC)** pattern. These pattern provides good code organization and facilitates maintenance and scalability.
