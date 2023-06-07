@@ -8,7 +8,7 @@ Lighthouse, a powerful performance analysis tool, allowed us to evaluate the ove
 
 *Figure 2: Lighthouse Performance Report for our Website*
 
-![image](https://github.com/lkalajzic/TripHub/assets/128607123/939027e9-6ddf-4375-a812-231519eb265a)
+![image](https://github.com/lkalajzic/TripHub/assets/128607123/71284bf9-c509-468c-aa64-7edda3d76b70)
 
 *Figure 3: Detailed Lighthouse preformance issues
 
