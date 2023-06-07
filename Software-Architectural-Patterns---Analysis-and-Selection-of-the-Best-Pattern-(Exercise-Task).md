@@ -13,8 +13,6 @@ Some of the relevant architectural patterns that we can consider are:
 
 - **Microservices**: An architectural pattern that enables independent scaling and development of individual application components. This can be useful when we have specific functionalities that need to be scaled or maintained independently. However, microservices require a more complex infrastructure for management and increase the complexity of integration between microservices.
 
-- **Event-Driven architecture**: A pattern that addresses the challenges of asynchronous events and reactive systems. This pattern provides increased scalability and fault tolerance. However, it requires well-defined event communication and increases the complexity of tracking and maintaining system state.
-
 - **Model-View-ViewModel (MVVM)**: An architectural pattern commonly used in client-side applications, especially in frameworks like Angular and Vue.js. It separates responsibilities between the model, view, and view model. MVVM promotes data binding and simplifies the development of complex user interfaces. It enhances testability and maintainability by decoupling the UI logic from the view components.
 
 - **Master-Slave architecture**: An architectural pattern where the master node controls and delegates tasks to the slave nodes. This pattern is often used in distributed systems and database replication scenarios. The master node manages the overall system, while the slave nodes perform specific tasks and report back to the master. It provides fault tolerance, load balancing, and scalability.
